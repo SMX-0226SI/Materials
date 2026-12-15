@@ -217,6 +217,10 @@ Si el sistema de còpies falla, no podrem restaurar les dades. Cal fer comprovac
 
 > ❗Al 1998 Pixar va perdre 90 minuts de pel·lícula de Toy Story 2 per un error en el sistema de còpies de seguretat, per sort una treballadora disposava d'una còpia de les dades al seu equip. [Enllaç a la notícia](https://www.redstor.com/resource-hub/five-of-the-biggest-scare-stories-in-data-backup-history/)
 
+<p align="center">
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHNkZ3g2ZDU2enN5Mzc1b280OWpzeWJ1ZXBnd2ZlODBxcTR1cDN6YSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/AgbhG0ZNWDilq/giphy.gif" alt="backup fail" width="400"/>
+</p>
+
 A més, aquestes comprovacions periòdiques permeten entrenar al personal en la restauració de les dades, ja que en cas d’incident, el temps de recuperació és crític i cal evitar errors que puguin empitjorar la situació. Per això és recomanable establir un calendari de proves de restauració, on es comprovi que les còpies es poden restaurar correctament i en el temps previst.
 
 > 💡 Si cal restaurar una arxiu de base de dades, és molt recomanable no sobreesciure les dades existents, d'aquesta manera es poden comparar les dues versions i si és necessari combinar-les.
