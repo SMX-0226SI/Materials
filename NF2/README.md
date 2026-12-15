@@ -39,5 +39,8 @@ RA2. Gestiona dispositius d'emmagatzematge descrivint els procediments efectuats
 2.7 Realitza còpies de seguretat amb diferents estratègies.
 
 2.8 Identifica les característiques dels mitjans d'emmagatzematge remots i extraïbles.
+
 2.9 Utilitza mitjans d'emmagatzematge remots i extraïbles.
+
 2.10 Crea i restaura imatges de suport de sistemes en funcionament.
+
