@@ -39,7 +39,8 @@ Altres vulnerabilitats afecten directament al SO o les aplicacions tant de clien
 
 Error en un sistema que permet violar la política de seguretat definida. Les vulnerabilitats poden ser físiques o més habitualment dels SO o dels programes utilitzats.
 
-> ❗Quan una vulnerabilitat encara no ha estat reportada, s’anomena de **0-day** (zero-day) i és especialment perillosa, ja que no existeix cap solució ni actualització que la corregeixi.
+>[!ALERT]
+>Quan una vulnerabilitat encara no ha estat reportada, s’anomena de **0-day** (zero-day) i és especialment perillosa, ja que no existeix cap solució ni actualització que la corregeixi.
 
 ![vulnerabilitats](./media/vulnerabilitats.png)
 
@@ -57,9 +58,10 @@ I com s'identifiquen les vulnerabilitats? Existeixen diverses bases de dades que
 
 Una vulnerabilitat es classifica per la seva gravetat (severity) "Low", "Medium", "High" o "Critical" i segons el sistema CVSS (Common Vulnerability Scoring System) que assigna un valor numèric de 0 a 10, on 0 és una vulnerabilitat sense impacte i 10 és una vulnerabilitat crítica.
 
-> ℹ️Score (puntuació): és un número de 0,0 a 10,0. Es calcula tècnicament avaluant variables fixes com la dificultat d'explotar el defecte, si requereix privilegis o l'impacte real en la confidencialitat i integritat del sistema.
+> [!NOTE]
+> **Score (puntuació):** és un número de 0,0 a 10,0. Es calcula tècnicament avaluant variables fixes com la dificultat d'explotar el defecte, si requereix privilegis o l'impacte real en la confidencialitat i integritat del sistema.
 >
->Gravetat: És una etiqueta de text (Baix, Mitjà, Alt o Crític). Ajuda als equips humans a entendre ràpidament la urgència del problema sense haver d'analitzar els decimals de l'algorisme.
+>**Gravetat:** És una etiqueta de text (Baix, Mitjà, Alt o Crític). Ajuda als equips humans a entendre ràpidament la urgència del problema sense haver d'analitzar els decimals de l'algorisme.
 
 Existeixen múltiples webs on es poden obtenir la relació de les vulnerabilitats i del seu impacte:
 
