@@ -84,7 +84,9 @@ Existeixen diverses eines que permeten explorar els sistemes tant en local, com 
 - OpenVas: deriva de Nessus i és open source.
 - Vera: eina per detectar vulnerabilitats per serveis web.
 
-> 💡Amb l'utilització massiva de la intel·ligència artificial, la seguretat no es podia quedar enrere i actualment, s'utilitzen model d'IA per la detecció de vulnerabilitats, un dels més coneguts és Claude Mythos d'Anthropic que ha detectat múltiples vulnerabilitats, algunes de les quals existien des de fa molt anys. [Enllaç a article sobre Claude Mythos](https://www.xataka.com.mx/seguridad/mythos-anthropic-puede-encontrar-vulnerabilidades-cualquier-software-acaban-descubrir-que-tambien-puede-explotar-cuestion-horas)
+> [!NOTE]
+> Amb l'utilització massiva de la intel·ligència artificial, la seguretat no es podia quedar enrere i actualment, s'utilitzen model d'IA per la detecció de vulnerabilitats, un dels més coneguts és Claude Mythos d'Anthropic que ha detectat múltiples vulnerabilitats, algunes de les quals existien des de fa molt anys. [Enllaç a article sobre Claude Mythos](https://www.xataka.com.mx/seguridad/mythos-anthropic-puede-encontrar-vulnerabilidades-cualquier-software-acaban-descubrir-que-tambien-puede-explotar-cuestion-horas).
+> L'altra cara de la moneda, és que els cibertacs i les ciberestafes han crescut també exponencialment, davant de sistemes que encara no s'han adaptat amb la mateixa rapidesa que ho fan els atacants.
 
 ### Risc i impacte
 
